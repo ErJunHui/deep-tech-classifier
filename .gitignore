@@ -44,3 +44,10 @@ venv/
 
 # Test output (tests/test_webapp/make_big_input.py)
 tests/test_webapp/out/
+
+# Local agent and browser-tool files (not part of the project)
+.agents/
+.claude/skills/
+.superpowers/
+.playwright-mcp/
+skills-lock.json

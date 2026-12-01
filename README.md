@@ -349,6 +349,8 @@ The web app's browser code has its own tests, which need Node.js:
 node --test "web/tests/**/*.test.js"
 ```
 
+Checks that still need a live run with API keys are listed in `docs/open-checks.md`.
+
 ## Project layout
 
 ```
