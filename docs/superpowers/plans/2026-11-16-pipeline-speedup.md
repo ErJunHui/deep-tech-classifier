@@ -1,5 +1,7 @@
 # Pipeline Speed-up Implementation Plan
 
+**Status: done except live measurements (archived record).** Every task is built except Task 6 (deferred) and Task 8 Steps 4–7, which need live keys; both are tracked in `docs/open-checks.md`. Do not execute the finished tasks again.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Cut a 4–5 company run from about 10 minutes to about 2, and a 5,000-company run from about 3 days to under one day, without changing what the pipeline decides.

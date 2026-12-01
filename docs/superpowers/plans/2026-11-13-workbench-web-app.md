@@ -1,5 +1,7 @@
 # Workbench Web App Implementation Plan
 
+**Status: done (archived record).** The web app is built and in the code; most checkboxes below were never ticked, so do not execute this plan again. The live check in Task 16 is tracked in `docs/open-checks.md`.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Turn the Workbench prototype into a working local web app that starts, watches, stops and resumes real classification runs, lets a reviewer confirm or reclassify verdicts, and exports the Excel workbook with those decisions in it.
@@ -17,7 +19,7 @@
 - Risk flag, action and confidence tier have one implementation shared by the Excel writer and the web app (Task 1). Thresholds: tier High ≥ 75, Medium ≥ 50; Uncertain = validator triggered and confidence < 70.
 - Server binds to `127.0.0.1` only, default port `8765`. No authentication. API keys stay in `.env` and are never sent to the browser; the browser only learns whether each key is set.
 - New runtime folders `runs/` and `uploads/`, and the test output folder `tests/webapp/out/`, are git-ignored.
-- No model names outside `pipeline/models.py`, `config.template.json`, tests and docs (existing rule from `NEXT_STEPS.md`). The frontend gets model IDs from `GET /api/setup`.
+- No model names outside `pipeline/models.py`, `config.template.json`, tests and docs (rule now in `docs/open-checks.md`). The frontend gets model IDs from `GET /api/setup`.
 - Visual design, copy, keyboard shortcuts and layout are taken from the prototype unchanged, except the four deviations listed under "Deviations from the prototype".
 - Tests: `python -m unittest discover tests` and `node --test web/tests/` both pass at the end of every task.
 - Third-party frontend code: only NumberFlow, vendored as one committed file under `web/vendor/` at a pinned version. The app never loads code from a CDN at runtime; it is a local tool and must work offline. Every screen must still work if the vendored file fails to load (counters fall back to plain text).

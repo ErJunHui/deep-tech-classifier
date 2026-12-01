@@ -1,5 +1,7 @@
 # Workbench UX Fixes Plan
 
+**Status: done (archived record).** All batches are built; do not execute this plan again.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Fix the problems found in a click-through of the web workbench on 2026-11-22. The first batch covers the two issues that confuse a reviewer or lose their work (#2, #4). #1 turned out not to be a bug.
